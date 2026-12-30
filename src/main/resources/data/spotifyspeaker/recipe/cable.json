@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["R ", "I "], "key": {"R": "minecraft:redstone", "I": "minecraft:iron_ingot"}, "result": {"id": "spotifyspeaker:cable"}}

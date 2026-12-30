@@ -1,0 +1,1 @@
+{"parent": "minecraft:block/orientable", "textures": {"top": "spotifyspeaker:block/desk_left", "front": "spotifyspeaker:block/desk_front", "side": "spotifyspeaker:block/top"}}

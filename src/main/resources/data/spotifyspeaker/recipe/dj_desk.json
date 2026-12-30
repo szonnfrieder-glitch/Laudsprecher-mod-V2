@@ -1,0 +1,1 @@
+{"type": "minecraft:crafting_shaped", "pattern": ["RNR", "PPP"], "key": {"P": "#minecraft:planks", "N": "minecraft:note_block", "R": "minecraft:redstone"}, "result": {"id": "spotifyspeaker:dj_desk"}}

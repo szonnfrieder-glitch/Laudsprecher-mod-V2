@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "id": "spotifyspeaker",
+  "version": "3.0.0",
+  "name": "Spotify Lautsprecher",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["de.speaker.SpeakerMod"],
+    "client": ["de.speaker.SpeakerClient"]
+  },
+  "depends": { "fabricloader": ">=0.19.5", "minecraft": "~26.3", "java": ">=25", "fabric-api": "*" }
+}
